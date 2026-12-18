@@ -26,7 +26,7 @@ Un cerebro. Múltiples tentáculos.
 
 Proyecto orientado a la investigación, el análisis y la auditoría de seguridad mediante una arquitectura modular e inteligente.
 
-"Explorar OCTOPUS" (https://github.com/sserraseca/Octopus)
+[Explorar OCTOPUS](https://github.com/sserraseca/Octopus)
 
 ---
 
